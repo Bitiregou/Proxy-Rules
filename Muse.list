@@ -1,10 +1,25 @@
 # NAME: Muse
-# DESCRIPTION: Muse AI
+# DESCRIPTION: Muse AI and Meta Services
 
+# Muse AI
 HOST-SUFFIX,muse.ai,PROXY
 HOST-SUFFIX,museai.com,PROXY
+
+# Meta AI
 HOST-SUFFIX,meta.ai,PROXY
 HOST-SUFFIX,meta.com,PROXY
 HOST-SUFFIX,atmeta.com,PROXY
 HOST-SUFFIX,metaaivm.com,PROXY
 HOST-SUFFIX,metaaiusercontent.com,PROXY
+
+# Instagram
+HOST-SUFFIX,instagram.com,PROXY
+HOST-SUFFIX,cdninstagram.com,PROXY
+
+# Facebook
+HOST-SUFFIX,facebook.com,PROXY
+HOST-SUFFIX,facebook.net,PROXY
+HOST-SUFFIX,fbcdn.net,PROXY
+HOST-SUFFIX,fb.com,PROXY
+HOST-SUFFIX,fb.me,PROXY
+HOST-SUFFIX,fbsbx.com,PROXY
