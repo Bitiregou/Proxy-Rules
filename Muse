@@ -1,0 +1,10 @@
+# NAME: Muse
+# DESCRIPTION: Muse AI
+
+HOST-SUFFIX,muse.ai,PROXY
+HOST-SUFFIX,museai.com,PROXY
+HOST-SUFFIX,meta.ai,PROXY
+HOST-SUFFIX,meta.com,PROXY
+HOST-SUFFIX,atmeta.com,PROXY
+HOST-SUFFIX,metaaivm.com,PROXY
+HOST-SUFFIX,metaaiusercontent.com,PROXY
