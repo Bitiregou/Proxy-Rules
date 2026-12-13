@@ -1,4 +1,8 @@
 # NAME: General
 # DESCRIPTION: General / uncategorized rules (Clash version)
 # Converted from QuantumultX/General.list
-payload: []
+payload:
+  # Terminus+
+  - DOMAIN,c1.zdz.plus
+  - DOMAIN,c2.zdz.plus
+  - DOMAIN,c.ha.zdz.plus
